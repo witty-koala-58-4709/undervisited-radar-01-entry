@@ -5,8 +5,8 @@ A deterministic program that ranks the Roblox games most likely to pass
 
 ## Model
 
-A logistic regression fitted on the 12 public practice snapshots. It scores
-each eligible game by its breakout probability from:
+A logistic regression (L2 lam=4) fitted on the 12 public practice
+snapshots. It scores each eligible game by its breakout probability from:
 
 - **recent level vs need** — the robust recent daily level against the
   visits still needed to reach 100k, and a 30-day projection of that level
